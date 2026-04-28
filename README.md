@@ -1,4 +1,4 @@
-# 🏠 House Price Prediction System (ML + Full Stack)
+# 🏠 House Price Prediction System (ML)
 
 An end-to-end Machine Learning project that predicts house prices based on key features like area, number of rooms, and amenities, with a real-time interactive web interface.
 
